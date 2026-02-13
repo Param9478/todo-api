@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "name": "Wake up at 7:00 AM",
+    "status": true
+  },
+  {
+    "id": "2",
+    "name": "Morning walk",
+    "status": false
+  },
+  {
+    "id": "3",
+    "name": "Waheguru Simran",
+    "status": false
+  },
+  {
+    "id": "4",
+    "name": "Breakfast",
+    "status": false
+  },
+  {
+    "id": "5",
+    "name": "Check emails",
+    "status": false
+  },
+  {
+    "id": "6",
+    "name": "Team meeting",
+    "status": false
+  },
+  {
+    "id": "7",
+    "name": "Lunch",
+    "status": false
+  },
+  {
+    "id": "8",
+    "name": "Read a book",
+    "status": false
+  },
+  {
+    "id": "9",
+    "name": "Evening walk",
+    "status": false
+  },
+  {
+    "id": "10",
+    "name": "Dinner",
+    "status": false
+  }
+]
